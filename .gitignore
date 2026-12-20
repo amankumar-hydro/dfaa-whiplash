@@ -1,0 +1,21 @@
+# data and results are never committed
+data/
+results/
+*.nc
+*.nc4
+*.npz
+*.h5
+*.grd
+*.GRD
+*.pkl
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.spyproject/
+.venv/
+env/
