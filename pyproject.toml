@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfaa-whiplash"
+version = "0.1.0"
+description = "Detect drought-flood abrupt alternation (hydroclimatic whiplash) in daily precipitation"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Aman Kumar" }]
+requires-python = ">=3.8"
+dependencies = ["numpy", "scipy", "pandas", "xarray", "netCDF4", "matplotlib"]
+
+[project.urls]
+Homepage = "https://github.com/amankumar-hydro/dfaa-whiplash"
+Paper = "https://doi.org/10.1016/j.ejrh.2025.102992"
+
+[tool.setuptools]
+packages = ["dfaa"]
